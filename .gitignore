@@ -1,0 +1,9 @@
+# compiled binary from `go build`
+/advent-of-code-2026
+
+# exclude vscode settings
+/.vscode
+
+# exclude all input files from AoC
+**/input.txt
+**/test.txt
