@@ -7,3 +7,4 @@
 # exclude all input files from AoC
 **/input.txt
 **/test.txt
+**/test[0-9].txt
